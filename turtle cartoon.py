@@ -1,6 +1,4 @@
-# This code is made by MRayan Asim
-# The turtle is a built-in module of the python but you can install it by:
-# pip install Pythonturtle
+
 import turtle
 
 
@@ -306,4 +304,5 @@ class Cartoon:
 
 
 if __name__ == "__main__":
+
     cartoon = Cartoon()
